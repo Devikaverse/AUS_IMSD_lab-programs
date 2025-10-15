@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .form1 {
+            border: 5px solid gray;
+            margin: 20px auto;
+            width: 30%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .item {
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: chocolate;
+            color: white;
+            cursor: pointer;
+        }
+
+        input[type="reset"]:hover {
+            background-color: lightgray;
+            cursor: pointer;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="form1">
+        <h1 style="text-align: center;">Login Form</h1>
+        <form action="">
+            <div class="item">
+                <input type="text" name="uname" placeholder="Enter your name" required />
+            </div>
+            <div class="item">
+                <input type="password" name="pwd" placeholder="Enter your password" required />
+            </div>
+            <div class="item">
+                <input type="submit" value="Login" />
+                <input type="reset" value="Reset" />
+            </div>
+        </form>
+    </div>
+</body>
+</html>

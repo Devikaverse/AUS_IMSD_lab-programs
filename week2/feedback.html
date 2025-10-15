@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Feedbck Form</title>
+        <style>
+          form{
+             text-align:left;
+          }
+          label{
+           align-items:top-left;
+          }
+  input {
+    border: 2px solid #aaa;
+    border-radius: 12px;
+    padding: 10px;
+    width: 30%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    margin-bottom:15px;
+  }
+  body{
+    align-items:center;
+  }
+  fieldset{
+    padding: 10px;
+    border: 0;
+  }
+</style>
+
+    </head>
+    <body>
+        <h1 text align="center">Feedback Form</h1>
+      <form action="/submit-feedback" method="post">
+  <fieldset>
+    <label>Name:</label>
+    <br>
+    <input type="text" placeholder="Enter name"><br>
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter email"><br>
+    <label>Subject:</label><br>
+    <input type="text" placeholder="Enter Subject"><br>
+    <label>Message:</label><br>
+       <textarea rows="5" cols="30"></textarea>
+    </fieldset>
+
+</form>
+</body>
+</html>
+

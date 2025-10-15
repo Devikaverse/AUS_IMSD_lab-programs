@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration Form</title>
+</head>
+<body>
+  <h1 style="text-align: center;">Event Registration Form</h1>
+
+  <form action="/submit" method="post" style="width: 400px; margin: auto;">
+    <fieldset>
+      <legend><strong>Register Now</strong></legend>
+
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required><br><br>
+
+      <label for="phone">Phone:</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required><br><br>
+
+      <label for="event">Select Event:</label><br>
+      <select id="event" name="event" required>
+        <option value="">--Choose an Event--</option>
+        <option value="Hackathon">Hackathon</option>
+        <option value="Workshop">Workshop</option>
+        <option value="Seminar">Seminar</option>
+        <option value="Webinar">Webinar</option>
+      </select><br><br>
+
+      <label>Meal Preference:</label><br>
+      <input type="radio" name="meal" value="Vegetarian"> Vegetarian
+      <input type="radio" name="meal" value="Non-Vegetarian"> Non-Vegetarian
+      <input type="radio" name="meal" value="Vegan"> Vegan<br><br>
+
+      <label for="size">T-Shirt Size:</label><br>
+      <select id="size" name="size" required>
+        <option value="">--Choose Size--</option>
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">Extra Large</option>
+      </select><br><br>
+
+      <input type="submit" value="Register">
+      <input type="reset" value="Clear">
+    </fieldset>
+  </form>
+</body>
+</html>

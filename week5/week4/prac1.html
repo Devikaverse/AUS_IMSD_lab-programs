@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌌 Celestial Registration Form 🌌</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Raleway', sans-serif;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+    .twinkle {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: sparkle 2s infinite;
+    }
+    @keyframes sparkle {
+      0% {opacity: 0;}
+      50% {opacity: 1;}
+      100% {opacity: 0;}
+    }
+    .form-box {
+      position: relative;
+      z-index: 1;
+      background-color: rgba(255, 255, 255, 0.92);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+      width: 100%;
+      max-width: 420px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 700;
+      font-size: 28px;
+      color: #222;
+    }
+    .input-group {
+      position: relative;
+      margin-bottom: 25px;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 16px 10px 10px 10px;
+      border: none;
+      border-bottom: 2px solid #999;
+      background: transparent;
+      font-size: 16px;
+      color: #222;
+      transition: 0.3s;
+    }
+    .input-group label {
+      position: absolute;
+      top: 16px;
+      left: 10px;
+      font-size: 16px;
+      color: #777;
+      pointer-events: none;
+      transition: 0.3s ease;
+      background-color: rgba(255,255,255,0.92);
+      padding: 0 4px;
+    }
+    .input-group input:focus + label,
+    .input-group input:not(:placeholder-shown) + label {
+      top: -10px;
+      font-size: 13px;
+      color: #00d2ff;
+    }
+    .submit-btn {
+      background: linear-gradient(to right, #00d2ff, #3a47d5);
+      color: white;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .submit-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <!-- Sparkle layers -->
+  <div class="twinkle" style="top: 10%; left: 20%; animation-delay: 0s;"></div>
+  <div class="twinkle" style="top: 25%; left: 70%; animation-delay: 1s;"></div>
+  <div class="twinkle" style="top: 60%; left: 50%; animation-delay: 0.5s;"></div>
+  <div class="twinkle" style="top: 80%; left: 30%; animation-delay: 1.5s;"></div>
+
+  <!-- Form -->
+  <div class="form-box">
+    <h2>🌠 Starborn Sign-Up</h2>
+    <form>
+      <div class="input-group">
+        <input type="text" id="fullname" name="fullname" required placeholder=" ">
+        <label for="fullname">Full Name</label>
+      </div>
+      <div class="input-group">
+        <input type="email" id="email" name="email" required placeholder=" ">
+        <label for="email">Email Address</label>
+      </div>
+      <div class="input-group">
+        <input type="password" id="password" name="password" required placeholder=" ">
+        <label for="password">Password</label>
+      </div>
+      <button type="submit" class="submit-btn">Register 🌟</button>
+    </form>
+  </div>
+</body>
+</html>

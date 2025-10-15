@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <style>
+    .left-col {
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center;">Student Registration Form</h1>
+  <h3 style="text-align: center;">Student Details</h3>
+
+  <form action="/" method="get">
+    <table border="1" cellspacing="0" cellpadding="10" align="center">
+      <tr><td class="left-col">Full Name:</td><td><input type="text" size="20" placeholder="Enter full Name"></td></tr>
+      <tr><td class="left-col">Email:</td><td><input type="email" placeholder="example@email.com"></td></tr>
+      <tr><td class="left-col">Password:</td><td><input type="password" size="20" ></td></tr>
+      <tr><td class="left-col">Mobile Number:</td><td><input type="number" placeholder="10-digit number"></td></tr>
+      <tr><td class="left-col">Age:</td><td><input type="number" min="18" max="90"></td></tr>
+      <tr><td class="left-col">Date of Birth:</td><td><input type="date"></td></tr>
+      <tr>
+        <td class="left-col">Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="Male"> Male
+          <input type="radio" name="gender" value="Female"> Female
+          <input type="radio" name="gender" value="Other"> Other
+        </td>
+      </tr>
+      <tr>
+        <td class="left-col">Courses Interested:</td>
+        <td>
+          <input type="checkbox" value="C"> C
+          <input type="checkbox" value="C++"> C++
+          <input type="checkbox" value="JAVA"> JAVA
+          <input type="checkbox" value="Python"> Python
+          <input type="checkbox" value="Web Development"> Web Development
+        </td>
+      </tr>
+      <tr>
+        <td class="left-col">Branch:</td>
+        <td>
+          <select>
+            <option>--select Branch--</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>CE</option>
+            <option>MECH</option>
+            <option>IT</option>
+            <option>AIML</option>
+          </select>
+        </td>
+      </tr>
+      <tr><td class="left-col">College Website:</td><td><input type="url" placeholder="https://www.example.com"></td></tr>
+      <tr><td class="left-col">Address:</td><td><textarea rows="5" cols="30" placeholder="Enter your address"></textarea></td></tr>
+      <tr><td class="left-col">Upload Resume:</td><td><input type="file"></td></tr>
+      <tr><td class="left-col">Preferred Time Slot:</td><td><input type="time"></td></tr>
+      <tr><td class="left-col">Skill Level (1-10):</td><td><input type="range" min="0" max="10"></td></tr>
+      <tr><td class="left-col">Favourite Colour:</td><td><input type="color"></td></tr>
+      <tr>
+        <td colspan="2" style="text-align: center;">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
